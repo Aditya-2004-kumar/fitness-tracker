@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fitness Tracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🏋️ Fitness Tracker</h1>
+
+    <!-- Form Card -->
+    <div class="card form-card">
+        <h2>Add Activity</h2>
+        <div class="form-grid">
+            <input type="date" id="date">
+            <input type="number" id="steps" placeholder="Steps">
+            <input type="number" id="calories" placeholder="Calories">
+            <input type="text" id="workout" placeholder="Workout Type">
+            <input type="number" id="duration" placeholder="Duration (min)">
+        </div>
+        <button class="btn" onclick="addData()">+ Add Entry</button>
+    </div>
+
+    <!-- Table Card -->
+    <div class="card">
+        <h2>📋 Activity Log</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Steps</th>
+                    <th>Calories</th>
+                    <th>Workout</th>
+                    <th>Duration</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody id="dataTable"></tbody>
+        </table>
+    </div>
+
+    <!-- Chart Card -->
+    <div class="card">
+        <h2>📊 Progress</h2>
+        <canvas id="myChart"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
